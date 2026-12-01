@@ -1,0 +1,14 @@
+LUTs by shisongsong, distributed under the accompanying MIT license.
+Source project: https://github.com/shisongsong/lut-studio
+Source archive: https://lut.openanthropic.com/download/lut-archive-64-luts.zip
+
+The files are reproduced unmodified from the archive's cubes/ directory.
+SHA-256:
+1ada3438c6580f23341d35c3bbce9cb124155fdd5b9a695fdc229e48727d382e  soft-veil.cube
+7679a9fa51ddbe79a8e36d8b28542f875dca43ef5d6a03257c531965a38ba81b  kodak-portra-160.cube
+079d0a2e4b13bfebe6f68c915c9da0b947b8d28c79f4d4d938e1e4136ce8054d  fuji-pro400h.cube
+0b471afd58927d36a9e3214c7d07ddcb5fc2777432385deea889603694e42d2b  mono-classic.cube
+bce2a860ee5416b346d1316327917484943c4d55923abbfc83917036d98550b6  fuji-astia-100f.cube
+c32b614919fd736d627a33404fc6d7ef8dac33ecffed8d7599d18ff87ca1938e  film-cream.cube
+1e863cced460b79ea73a664725b30991502f1d1b49fb48b510e1be9c974fa86e  fuji-classic-chrome.cube
+9e50f431ac32a722fb7642fd0f1a91a525f83e5e159973d7d856559eacb1b4cf  ricoh-positive.cube
