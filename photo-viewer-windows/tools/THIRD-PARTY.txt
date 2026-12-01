@@ -1,0 +1,46 @@
+Original Photo Viewer 0.11.1 · bundled third-party components
+
+OriginalPhotoViewer.exe starts the bundled unmodified CPython 3.13.17
+interpreter and the Python source in the app folder. Library binaries are
+loaded from runtime/site-packages and can be replaced with compatible builds.
+The package includes each wheel's notices in the corresponding .dist-info
+directory. runtime/PYTHON-LICENSE.txt contains the Python license.
+
+CPython 3.13.17 · Python Software Foundation License
+Source: https://www.python.org/ftp/python/3.13.17/Python-3.13.17.tgz
+
+PySide6 Essentials and Shiboken6 6.10.3 · LGPL-3.0
+Qt Core, Gui, Widgets and Network 6.10.3 · LGPL-3.0
+The corresponding sources and build instructions are available from:
+https://github.com/pyside/pyside-setup/tree/v6.10.3
+https://github.com/qt/qtbase/tree/v6.10.3
+https://pypi.org/project/PySide6-Essentials/6.10.3/
+The LGPL permits modifying the libraries, replacing them with compatible
+versions, and reverse-engineering the combined work for debugging those
+modifications. The LGPL and GPL texts are included in this directory.
+The Microsoft Visual C++ runtime is provided app-locally as distributed
+with the CPython and Qt for Python binaries.
+
+rawpy 0.28.0 and embedded LibRaw · MIT and LibRaw's LGPL/CDDL terms
+https://github.com/letmaik/rawpy/tree/v0.28.0
+https://www.libraw.org/download
+
+Pillow 13.0.0 · HPND
+https://github.com/python-pillow/Pillow/tree/13.0.0
+
+pillow-heif 1.9.0 and embedded libheif/codecs · BSD and bundled licenses
+https://github.com/bigcat88/pillow_heif
+https://github.com/strukturag/libheif
+
+ExifRead 3.5.1 · BSD-3-Clause
+https://github.com/ianare/exif-py
+
+NumPy 2.5.5 · BSD-3-Clause and bundled binary notices
+https://github.com/numpy/numpy/tree/v2.5.5
+
+psd-tools 1.27.0 and attrs 26.1.0 · MIT
+https://github.com/psd-tools/psd-tools
+https://github.com/python-attrs/attrs
+
+Eight 3D LUTs · MIT
+Original source and hashes appear in app/luts/NOTICE.txt.
